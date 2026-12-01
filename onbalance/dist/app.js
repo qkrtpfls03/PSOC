@@ -80,7 +80,7 @@ if(byId('lunch-analysis')&&(liveOk||(live&&live.error))){   // 분석 화면: �
     const tag=document.createElement('span');tag.textContent=String(item.name).slice(0,20);box.appendChild(tag);photo.appendChild(box);
    });
   }
-  if(basis)basis.innerHTML='AI가 사진으로 추정한 결과예요 · 실측 아님'+(live.portion?'<br>양: '+esc(live.portion):'')+(live.portion_note?'<br>'+esc(live.portion_note):'');
+  if(basis)basis.innerHTML='AI가 사진으로 추정한 결과예요 · 실측 아님';   // 설명이 길면 아래 버튼과 겹쳐서 한 줄만 보여 줘요
  }
 }
 if(document.body.dataset.page==='choices'&&liveOk){   // 보완점 화면: AI가 제안한 다음 끼니
